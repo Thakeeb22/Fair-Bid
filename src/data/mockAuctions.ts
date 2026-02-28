@@ -23,8 +23,8 @@ export interface Auction {
   reveals: number;
 }
 
-export const MOCK_WALLET = "0x04aB3...f8e2";
-export const MOCK_WALLET_FULL = "0x04aB3f19c7d2E8a6B14d5c9F2e7A3b6D8c1E4f9e2";
+export const MOCK_WALLET = "0x023d3...d155e";
+export const MOCK_WALLET_FULL = "0x025d3F11dfB576010B4d7359E01bb9dAfb1573F303f6d90193D419A83a7d155e";
 
 export const mockAuctions: Auction[] = [
   {

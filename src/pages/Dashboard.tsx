@@ -27,9 +27,9 @@ const Dashboard: React.FC = () => {
   })();
 
   const stats = [
-    { label: "Active Auctions", value: "3", icon: Gavel, trend: "+2 today" },
-    { label: "Total Volume", value: "124.5 STRK", icon: TrendingUp, trend: "+18.4%" },
-    { label: "My Bids", value: "7", icon: Star, trend: "2 pending" },
+    { label: "Active Auctions", value: "1", icon: Gavel, trend: "Live" },
+    { label: "Total Bids", value: "6", icon: TrendingUp, trend: "All Time" },
+    { label: "Participants", value: "3", icon: Star, trend: "Unique" },
   ];
 
   return (
